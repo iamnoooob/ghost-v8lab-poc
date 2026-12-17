@@ -1,5 +1,1 @@
-<!DOCTYPE html><html><head><title>attacker</title>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"BENIGN_TEST_TITLE","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:2369/hello-fixed/"}}
-</script>
-</head><body><a href="http://localhost:2369/hello-fixed/">target</a></body></html>
+{"target":"http://localhost:2369/hello-fixed/","note":"benign verification body"}
